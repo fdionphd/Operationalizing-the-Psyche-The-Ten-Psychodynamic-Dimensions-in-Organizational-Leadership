@@ -2,7 +2,7 @@
 **White Paper Series: Advanced Human Capital Strategies**  
 **Date:** October 2023  
 **Subject:** The Architecture of Consciousness and its Impact on Executive Performance  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -199,4 +199,4 @@ Siegel, D. J. (2007). *The mindful brain: Reflection and attunement in the culti
 Stern, D. N. (1985). *The interpersonal world of the infant*. Basic Books.
 
 ---
-**Formal Citation:** F. Dion, Ph.D. (2023). *Operationalizing the Psyche: The Ten Psychodynamic Dimensions in Organizational Leadership*. TUOS Press. https://doi.org/10.5281/zenodo.18398470
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *Operationalizing the Psyche: The Ten Psychodynamic Dimensions in Organizational Leadership*. TUOS Press. https://doi.org/10.5281/zenodo.18398470
